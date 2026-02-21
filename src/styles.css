@@ -1,0 +1,27 @@
+/* =============================================
+   ESTILOS GLOBALES DE LA APLICACIÓN
+   =============================================
+   Estos estilos se aplican a TODA la app.
+   Los estilos de cada componente son "encapsulados"
+   (solo afectan a ese componente), pero estos son globales.
+   ============================================= */
+
+/* Reset básico: elimina márgenes y paddings por defecto del navegador */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo base del cuerpo de la página */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f6fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Los enlaces no tienen subrayado por defecto */
+a {
+  text-decoration: none;
+}
